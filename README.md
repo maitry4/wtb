@@ -1,100 +1,64 @@
 # WTB — What To Build
 
-**3 real startups. Every day. One idea you could actually build.**
+**3 real startups. Every day. 1 hour to sketch your own.**
 
-WTB is a dead-simple discovery engine for aspiring founders. Every day, users receive **3 fresh launched products** from high-signal startup sources, paired with an AI-generated idea tailored to their interests, profile, and saved bookmarks.
-
-Open once. Get inspired. Build something.
+WTB is a minimalist creative catalyst for aspiring founders. It combats "ideation fatigue" by replacing infinite scrolling with a daily ritual: **Exposure, Boredom, and Creation.**
 
 ---
 
-## ✨ Why WTB Exists
+## 🧠 The Philosophy: Exposure & Boredom
 
-Most people don’t lack ambition. They lack direction.
+Most founders don't need more "AI-generated ideas." They need the right **input** and the **mental space** to synthesize their own.
 
-WTB helps aspiring founders discover startup opportunities by showing:
-
-- Real products already working in the market  
-- Clear explanations of what they do  
-- One personalized spark: **what you could build next**
-
-No endless feeds. No fake guru content. No noisy chatbots.
-
-Just daily founder fuel.
+1.  **Exposure**: Every day at midnight UTC, you receive exactly **3 high-signal sparks** based on real, successful startups and market gaps.
+2.  **Boredom**: We give you a hint, a nudge, and then... nothing. We stop the noise.
+3.  **Creation**: You get a digital whiteboard. For one hour, you scribble, sketch, and connect the dots. You build the MVP in your head before you write a single line of code.
 
 ---
 
-## 🚀 Core Experience
+## 🚀 The Daily Ritual
 
-Every day at **midnight UTC**, WTB refreshes a global pool of newly launched and trending products.
+### 1. The Daily 3
+Exactly 3 personalized cards featuring:
+- **The Anchor**: A real startup making waves.
+- **The Gap**: Why it’s not perfect (localization, missing features, niche markets).
+- **The Hint**: A subtle nudge to spark your "What if?" moment.
 
-Each user receives **exactly 3 personalized cards**.
+### 2. The Digital Whiteboard
+The core of the WTB experience. A minimalist canvas where you:
+- **Sketch the Flow**: Draw your MVP's user journey.
+- **Scribble the Logic**: Map out the core value prop.
+- **Save the Spark**: Every sketch is archived in your personal "Idea Library."
 
-Each card contains:
-
-- **Startup Name**
-- **What it does** (short + clear)
-- **Why it matters**
-- **What you could build** — AI-generated opportunity based on your interests and bookmarks
-
-Users can bookmark ideas they like and build their own opportunity library over time.
-
----
-
-## 🧠 How It Works
-
-### 1. Fresh Daily Product Pool
-
-Products are discovered from 100+ curated startup and launch platforms using Google Programmable Search Engine.
-
-### 2. Smart Personalization
-
-Gemini + Gemma analyze:
-
-- User interests  
-- Previously bookmarked ideas  
-- Product categories  
-- Founder behavior patterns  
-
-Then rank the best 3 products for each user.
-
-### 3. Opportunity Generation
-
-For each product, AI creates a realistic angle the user could build.
-
-Example:
-
-> Product: Calendly  
-> What you could build: Booking tool for Indian tutors with WhatsApp reminders.
+### 3. Build History
+Over time, you don't just have bookmarks—you have a visual timeline of your creative evolution. See how your ideas have grown from day 1 to day 100.
 
 ---
 
-## 📱 MVP Features
+## 📱 Features
 
-### Daily 3-Card Feed
+- **Daily 3-Card Feed**: High-signal, low-noise startup curation.
+- **Minimalist Digital Canvas**: Tools designed for quick sketching and logic mapping.
+- **Personalized Hints**: AI-driven nudges based on your interests and past sketches.
+- **Idea Archive**: A permanent home for your "1-hour deep dives."
+- **Focus Mode**: No distractions. Just you, the sparks, and the canvas.
 
-Exactly 3 personalized startup ideas daily.
+---
 
-### AI Build Sparks
+## 🛠️ Tech Stack & Open Source
 
-Concrete startup ideas tailored to each user.
+WTB is free and open-source. We believe the best tools for founders should be built *by* founders.
 
-### Bookmarks
+- **Frontend**: Flutter (for a smooth, cross-platform canvas experience).
+- **Backend**: Firebase (Auth & Real-time storage for sketches) and FastAPI for data extraction and LLM orchestration.
+- **AI Engine**: Gemini (Personalization & Hint generation).
+- **Caching**: Redis (For instant daily refreshes).
 
-Save products and ideas for later.
+---
 
-### Fast Loading
+## 🌟 Contributing
 
-Redis-backed caching for instant delivery.
+We want to build the world's best "thinking tool" for builders. If you're a developer, designer, or researcher who loves the "Exposure & Boredom" philosophy, come help us build it.
 
-### Secure Accounts
+Open once. Sketch. Build something real.
 
-Firebase authentication and storage.
-
-### Dark Mode UI
-
-Smooth Flutter experience with clean minimal design.
-
-### Fully Automated
-
-Daily refresh jobs run automatically.
